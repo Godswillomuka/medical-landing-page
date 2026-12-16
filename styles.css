@@ -68,3 +68,18 @@ body {
 .main-nav a:hover {
     color: var(--primary-blue);
 }
+
+.hero {
+    background-image: linear-gradient(rgba(0, 86, 179, 0.7), rgba(0, 86, 179, 0.7)), url('https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=1920&q=80');
+    background-size: cover;
+    background-position: center;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    color: var(--clean-white);
+    text-align: center;
+}
+
+.hero-content {
+    max-width: 800px;
+}
