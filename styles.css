@@ -244,3 +244,63 @@ body {
     color: #555;
     margin-bottom: 20px;
 }
+
+.doctors {
+    padding: 80px 0;
+    background-color: var(--clean-white);
+}
+
+.doctors-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.doctor-card {
+    text-align: center;
+    background: var(--soft-gray);
+    border-radius: 10px;
+    overflow: hidden;
+    padding-bottom: 20px;
+}
+
+.doctor-img-wrapper {
+    position: relative;
+    overflow: hidden;
+}
+
+.doctor-img-wrapper img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+}
+
+.social-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 86, 179, 0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.doctor-img-wrapper:hover .social-overlay {
+    opacity: 1;
+}
+
+.social-overlay a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border: 1px solid white;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
