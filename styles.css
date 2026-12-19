@@ -374,3 +374,15 @@ body {
     box-shadow: 0 0 5px rgba(0, 86, 179, 0.2);
 }
 
+
+.booking-form button {
+    background-color: var(--primary-blue);
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 1.1rem;
+}
+
+.booking-form button:hover {
+    background-color: #004494;
+}
