@@ -425,3 +425,29 @@ body {
     padding-top: 20px;
     color: #888;
 }
+
+@media (max-width: 768px) {
+    .header-container {
+        flex-direction: column;
+        height: auto;
+        padding: 15px 20px;
+    }
+
+    .main-nav ul {
+        margin-top: 15px;
+        gap: 15px;
+        font-size: 0.9rem;
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .about-container {
+        flex-direction: column;
+    }
+
+    .about-image {
+        order: -1;
+    }
+}
