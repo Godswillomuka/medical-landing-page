@@ -4,7 +4,7 @@ A modern, responsive, and accessible medical clinic landing page built using sem
 
 ## Description
 
-MediCare is a front-end web project focused on creating a high-quality user interface for a healthcare provider. The design prioritizes readability, accessibility, and a calming color palette to instill trust and professionalism. The layout is fully responsive, ensuring a seamless experience across desktop, tablet, and mobile devices. 
+MediCare is a front-end web project focused on creating a high-quality user interface for a healthcare provider. The design prioritizes readability, accessibility, and a calming color palette to instill trust and professionalism. The layout is fully responsive, ensuring a seamless experience across desktop, tablet, and mobile devices.
 
 This project was developed using a structured, incremental approach, emphasizing clean code architecture and maintainability.
 
@@ -23,7 +23,7 @@ This project was developed using a structured, incremental approach, emphasizing
 ## Technologies Used
 
 - HTML5: For semantic and accessible document structure.
-- CSS3: 
+- CSS3:
   - Flexbox and CSS Grid for complex layouts.
   - CSS Custom Properties (Variables) for centralized theming.
   - CSS Transitions and Keyframe Animations for micro-interactions.
